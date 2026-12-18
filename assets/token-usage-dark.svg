@@ -1,61 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="800" height="260" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="40" font-size="13" fill="#9198a1">Tokens · last 30 days</text>
-<text x="24" y="74" font-size="30" font-weight="600" fill="#f0f6fc">19.1B</text>
+<text x="24" y="74" font-size="30" font-weight="600" fill="#f0f6fc">17.2B</text>
 <rect x="646" y="31" width="10" height="10" rx="2" fill="#f0b552"/>
-<text x="661" y="40" font-size="12" fill="#9198a1">CLIProxyAPI 1.7B</text>
+<text x="661" y="40" font-size="12" fill="#9198a1">CLIProxyAPI 1.3B</text>
 <rect x="537" y="31" width="10" height="10" rx="2" fill="#4493f8"/>
-<text x="552" y="40" font-size="12" fill="#9198a1">Cohub 17.4B</text>
-<text x="776" y="74" font-size="12" text-anchor="end" fill="#9198a1">deepseek-flash 6.0B  ·  claude-opus-5-5 4.6B  ·  claude-haiku-5-5 2.2B</text>
+<text x="552" y="40" font-size="12" fill="#9198a1">Cohub 15.9B</text>
+<text x="776" y="74" font-size="12" text-anchor="end" fill="#9198a1">deepseek-flash 5.4B  ·  claude-opus-5-5 4.2B  ·  claude-haiku-5-5 2.2B</text>
 <line x1="24" y1="224" x2="776" y2="224" stroke="#30363d"/>
-<rect x="28.0" y="112.6" width="17.0" height="111.4" rx="1.5" fill="#4493f8"><title>2026-11-19 1.9B</title></rect>
-<rect x="28.0" y="92.0" width="17.0" height="20.6" rx="1.5" fill="#f0b552"><title>2026-11-19 356.6M</title></rect>
-<rect x="53.1" y="199.3" width="17.0" height="24.7" rx="1.5" fill="#4493f8"><title>2026-11-20 428.3M</title></rect>
-<rect x="53.1" y="194.0" width="17.0" height="5.3" rx="1.5" fill="#f0b552"><title>2026-11-20 91.0M</title></rect>
-<rect x="78.1" y="159.3" width="17.0" height="64.7" rx="1.5" fill="#4493f8"><title>2026-11-21 1.1B</title></rect>
-<rect x="78.1" y="157.8" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-21 3.6M</title></rect>
-<rect x="103.2" y="210.4" width="17.0" height="13.6" rx="1.5" fill="#4493f8"><title>2026-11-22 235.0M</title></rect>
-<rect x="128.3" y="183.9" width="17.0" height="40.1" rx="1.5" fill="#4493f8"><title>2026-11-23 694.5M</title></rect>
-<rect x="128.3" y="182.4" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-23 25.7M</title></rect>
-<rect x="153.3" y="181.7" width="17.0" height="42.3" rx="1.5" fill="#4493f8"><title>2026-11-24 732.8M</title></rect>
-<rect x="153.3" y="173.9" width="17.0" height="7.8" rx="1.5" fill="#f0b552"><title>2026-11-24 135.5M</title></rect>
-<rect x="178.4" y="201.6" width="17.0" height="22.4" rx="1.5" fill="#4493f8"><title>2026-11-25 388.0M</title></rect>
-<rect x="203.5" y="170.0" width="17.0" height="54.0" rx="1.5" fill="#4493f8"><title>2026-11-26 935.4M</title></rect>
-<rect x="203.5" y="168.5" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-26 9.1M</title></rect>
-<rect x="228.5" y="147.2" width="17.0" height="76.8" rx="1.5" fill="#4493f8"><title>2026-11-27 1.3B</title></rect>
-<rect x="228.5" y="145.7" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-27 448.8K</title></rect>
-<rect x="253.6" y="189.6" width="17.0" height="34.4" rx="1.5" fill="#4493f8"><title>2026-11-28 596.5M</title></rect>
-<rect x="278.7" y="191.2" width="17.0" height="32.8" rx="1.5" fill="#4493f8"><title>2026-11-29 569.0M</title></rect>
-<rect x="278.7" y="189.7" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-29 896</title></rect>
-<rect x="303.7" y="184.7" width="17.0" height="39.3" rx="1.5" fill="#4493f8"><title>2026-11-30 681.6M</title></rect>
-<rect x="303.7" y="179.8" width="17.0" height="4.9" rx="1.5" fill="#f0b552"><title>2026-11-30 85.0M</title></rect>
-<rect x="328.8" y="207.7" width="17.0" height="16.3" rx="1.5" fill="#4493f8"><title>2026-12-01 283.2M</title></rect>
-<rect x="328.8" y="198.6" width="17.0" height="9.1" rx="1.5" fill="#f0b552"><title>2026-12-01 157.5M</title></rect>
-<rect x="353.9" y="196.9" width="17.0" height="27.1" rx="1.5" fill="#4493f8"><title>2026-12-02 469.7M</title></rect>
-<rect x="353.9" y="189.6" width="17.0" height="7.3" rx="1.5" fill="#f0b552"><title>2026-12-02 126.6M</title></rect>
-<rect x="378.9" y="183.6" width="17.0" height="40.4" rx="1.5" fill="#4493f8"><title>2026-12-03 699.8M</title></rect>
-<rect x="378.9" y="176.6" width="17.0" height="7.0" rx="1.5" fill="#f0b552"><title>2026-12-03 122.0M</title></rect>
-<rect x="404.0" y="195.0" width="17.0" height="29.0" rx="1.5" fill="#4493f8"><title>2026-12-04 502.7M</title></rect>
-<rect x="404.0" y="193.5" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-04 22.2M</title></rect>
-<rect x="429.1" y="195.9" width="17.0" height="28.1" rx="1.5" fill="#4493f8"><title>2026-12-05 487.1M</title></rect>
-<rect x="429.1" y="194.4" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-05 3.6M</title></rect>
-<rect x="454.1" y="213.2" width="17.0" height="10.8" rx="1.5" fill="#4493f8"><title>2026-12-06 187.1M</title></rect>
-<rect x="479.2" y="219.2" width="17.0" height="4.8" rx="1.5" fill="#4493f8"><title>2026-12-07 82.7M</title></rect>
-<rect x="504.3" y="211.0" width="17.0" height="13.0" rx="1.5" fill="#4493f8"><title>2026-12-08 224.6M</title></rect>
-<rect x="529.3" y="214.7" width="17.0" height="9.3" rx="1.5" fill="#4493f8"><title>2026-12-09 160.5M</title></rect>
-<rect x="554.4" y="219.9" width="17.0" height="4.1" rx="1.5" fill="#4493f8"><title>2026-12-10 71.9M</title></rect>
-<rect x="579.5" y="221.0" width="17.0" height="3.0" rx="1.5" fill="#4493f8"><title>2026-12-11 51.6M</title></rect>
-<rect x="604.5" y="200.8" width="17.0" height="23.2" rx="1.5" fill="#4493f8"><title>2026-12-12 402.9M</title></rect>
-<rect x="629.6" y="203.4" width="17.0" height="20.6" rx="1.5" fill="#4493f8"><title>2026-12-13 357.3M</title></rect>
-<rect x="654.7" y="189.3" width="17.0" height="34.7" rx="1.5" fill="#4493f8"><title>2026-12-14 602.0M</title></rect>
-<rect x="654.7" y="162.9" width="17.0" height="26.4" rx="1.5" fill="#f0b552"><title>2026-12-14 457.4M</title></rect>
-<rect x="679.7" y="179.8" width="17.0" height="44.2" rx="1.5" fill="#4493f8"><title>2026-12-15 765.7M</title></rect>
-<rect x="679.7" y="174.8" width="17.0" height="5.0" rx="1.5" fill="#f0b552"><title>2026-12-15 87.0M</title></rect>
-<rect x="704.8" y="147.4" width="17.0" height="76.6" rx="1.5" fill="#4493f8"><title>2026-12-16 1.3B</title></rect>
-<rect x="704.8" y="145.9" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-16 2.7M</title></rect>
-<rect x="729.9" y="161.7" width="17.0" height="62.3" rx="1.5" fill="#4493f8"><title>2026-12-17 1.1B</title></rect>
-<rect x="754.9" y="222.5" width="17.0" height="1.5" rx="1.5" fill="#4493f8"><title>2026-12-18 14.7M</title></rect>
-<text x="36.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">11-19</text>
-<text x="412.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">12-04</text>
-<text x="763.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">12-18</text>
+<rect x="28.0" y="181.5" width="17.0" height="42.5" rx="1.5" fill="#4493f8"><title>2026-11-20 428.3M</title></rect>
+<rect x="28.0" y="172.5" width="17.0" height="9.0" rx="1.5" fill="#f0b552"><title>2026-11-20 91.0M</title></rect>
+<rect x="53.1" y="112.9" width="17.0" height="111.1" rx="1.5" fill="#4493f8"><title>2026-11-21 1.1B</title></rect>
+<rect x="53.1" y="111.4" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-21 3.6M</title></rect>
+<rect x="78.1" y="200.7" width="17.0" height="23.3" rx="1.5" fill="#4493f8"><title>2026-11-22 235.0M</title></rect>
+<rect x="103.2" y="155.2" width="17.0" height="68.8" rx="1.5" fill="#4493f8"><title>2026-11-23 694.5M</title></rect>
+<rect x="103.2" y="152.6" width="17.0" height="2.5" rx="1.5" fill="#f0b552"><title>2026-11-23 25.7M</title></rect>
+<rect x="128.3" y="151.4" width="17.0" height="72.6" rx="1.5" fill="#4493f8"><title>2026-11-24 732.8M</title></rect>
+<rect x="128.3" y="137.9" width="17.0" height="13.4" rx="1.5" fill="#f0b552"><title>2026-11-24 135.5M</title></rect>
+<rect x="153.3" y="185.5" width="17.0" height="38.5" rx="1.5" fill="#4493f8"><title>2026-11-25 388.0M</title></rect>
+<rect x="178.4" y="131.3" width="17.0" height="92.7" rx="1.5" fill="#4493f8"><title>2026-11-26 935.4M</title></rect>
+<rect x="178.4" y="129.8" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-26 9.1M</title></rect>
+<rect x="203.5" y="92.0" width="17.0" height="132.0" rx="1.5" fill="#4493f8"><title>2026-11-27 1.3B</title></rect>
+<rect x="203.5" y="90.5" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-27 448.8K</title></rect>
+<rect x="228.5" y="164.9" width="17.0" height="59.1" rx="1.5" fill="#4493f8"><title>2026-11-28 596.5M</title></rect>
+<rect x="253.6" y="167.6" width="17.0" height="56.4" rx="1.5" fill="#4493f8"><title>2026-11-29 569.0M</title></rect>
+<rect x="253.6" y="166.1" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-11-29 896</title></rect>
+<rect x="278.7" y="156.4" width="17.0" height="67.6" rx="1.5" fill="#4493f8"><title>2026-11-30 681.6M</title></rect>
+<rect x="278.7" y="148.0" width="17.0" height="8.4" rx="1.5" fill="#f0b552"><title>2026-11-30 85.0M</title></rect>
+<rect x="303.7" y="195.9" width="17.0" height="28.1" rx="1.5" fill="#4493f8"><title>2026-12-01 283.2M</title></rect>
+<rect x="303.7" y="180.3" width="17.0" height="15.6" rx="1.5" fill="#f0b552"><title>2026-12-01 157.5M</title></rect>
+<rect x="328.8" y="177.4" width="17.0" height="46.6" rx="1.5" fill="#4493f8"><title>2026-12-02 469.7M</title></rect>
+<rect x="328.8" y="164.9" width="17.0" height="12.5" rx="1.5" fill="#f0b552"><title>2026-12-02 126.6M</title></rect>
+<rect x="353.9" y="154.6" width="17.0" height="69.4" rx="1.5" fill="#4493f8"><title>2026-12-03 699.8M</title></rect>
+<rect x="353.9" y="142.5" width="17.0" height="12.1" rx="1.5" fill="#f0b552"><title>2026-12-03 122.0M</title></rect>
+<rect x="378.9" y="174.2" width="17.0" height="49.8" rx="1.5" fill="#4493f8"><title>2026-12-04 502.7M</title></rect>
+<rect x="378.9" y="172.0" width="17.0" height="2.2" rx="1.5" fill="#f0b552"><title>2026-12-04 22.2M</title></rect>
+<rect x="404.0" y="175.7" width="17.0" height="48.3" rx="1.5" fill="#4493f8"><title>2026-12-05 487.1M</title></rect>
+<rect x="404.0" y="174.2" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-05 3.6M</title></rect>
+<rect x="429.1" y="205.5" width="17.0" height="18.5" rx="1.5" fill="#4493f8"><title>2026-12-06 187.1M</title></rect>
+<rect x="454.1" y="215.8" width="17.0" height="8.2" rx="1.5" fill="#4493f8"><title>2026-12-07 82.7M</title></rect>
+<rect x="479.2" y="201.7" width="17.0" height="22.3" rx="1.5" fill="#4493f8"><title>2026-12-08 224.6M</title></rect>
+<rect x="504.3" y="208.1" width="17.0" height="15.9" rx="1.5" fill="#4493f8"><title>2026-12-09 160.5M</title></rect>
+<rect x="529.3" y="216.9" width="17.0" height="7.1" rx="1.5" fill="#4493f8"><title>2026-12-10 71.9M</title></rect>
+<rect x="554.4" y="218.9" width="17.0" height="5.1" rx="1.5" fill="#4493f8"><title>2026-12-11 51.6M</title></rect>
+<rect x="579.5" y="184.1" width="17.0" height="39.9" rx="1.5" fill="#4493f8"><title>2026-12-12 402.9M</title></rect>
+<rect x="604.5" y="188.6" width="17.0" height="35.4" rx="1.5" fill="#4493f8"><title>2026-12-13 357.3M</title></rect>
+<rect x="629.6" y="164.3" width="17.0" height="59.7" rx="1.5" fill="#4493f8"><title>2026-12-14 602.0M</title></rect>
+<rect x="629.6" y="119.0" width="17.0" height="45.3" rx="1.5" fill="#f0b552"><title>2026-12-14 457.4M</title></rect>
+<rect x="654.7" y="148.1" width="17.0" height="75.9" rx="1.5" fill="#4493f8"><title>2026-12-15 765.7M</title></rect>
+<rect x="654.7" y="139.5" width="17.0" height="8.6" rx="1.5" fill="#f0b552"><title>2026-12-15 87.0M</title></rect>
+<rect x="679.7" y="92.4" width="17.0" height="131.6" rx="1.5" fill="#4493f8"><title>2026-12-16 1.3B</title></rect>
+<rect x="679.7" y="90.9" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-16 2.7M</title></rect>
+<rect x="704.8" y="117.0" width="17.0" height="107.0" rx="1.5" fill="#4493f8"><title>2026-12-17 1.1B</title></rect>
+<rect x="729.9" y="200.8" width="17.0" height="23.2" rx="1.5" fill="#4493f8"><title>2026-12-18 233.7M</title></rect>
+<rect x="729.9" y="199.3" width="17.0" height="1.5" rx="1.5" fill="#f0b552"><title>2026-12-18 9.2M</title></rect>
+<rect x="754.9" y="207.8" width="17.0" height="16.2" rx="1.5" fill="#4493f8"><title>2026-12-19 163.7M</title></rect>
+<text x="36.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">11-20</text>
+<text x="412.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">12-05</text>
+<text x="763.5" y="246" font-size="11" text-anchor="middle" fill="#9198a1">12-19</text>
 </svg>
